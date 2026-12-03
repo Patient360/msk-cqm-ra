@@ -1,3 +1,6 @@
+##Calculation Workbooks##
+The following calculation workbooks provide free access to the methodology and steps needed to calculate each measure. This includes risk adjustment covariates, measure calculation examples with a calculator, and more. Comprehensive adherence to the calculation workbooks is required for accurate MIPS reporting of these measures.
+
 ## MSK Measure Stewards
 CQMs 518–522 are co-stewarded by Patient360 and Limber/Net Health.
 
