@@ -7,6 +7,9 @@ The following calculation workbooks provide free access to the methodology and s
 * [Quality ID #521: Functional Improvement for Patients with Lower Extremity Impairments](RY2027/QID521.xlsx)
 * [Quality ID #522: Functional Improvement for Patients with Knee Impairments](RY2027/QID522.xlsx)
 
+## User Guides
+These plain-language user guides cover MIPS Clinical Quality Measures (CQMs) 518–522, which assess functional improvement for patients with neck, upper extremity, back, lower extremity and knee impairments. The official CMS measure specifications are the source of truth. These user guides help explain the CQMs in everyday terms but don't replace the specifications. Consult them to make sure your MIPS reporting is accurate. CMS posts the final 2027 measure specifications in the [QPP Resource Library](https://qpp.cms.gov/resources/resource-library).
+
 ## MSK Measure Stewards
 CQMs 518–522 are co-stewarded by Patient360 and Limber/Net Health.
 
