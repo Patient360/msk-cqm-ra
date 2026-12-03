@@ -1,3 +1,6 @@
+## Overview
+This repository provides access to the calculation methods and supporting materials for MIPS CQMs 518–522.
+
 ## Calculation Workbooks
 The following calculation workbooks provide free access to the methodology and steps needed to calculate each measure. This includes risk adjustment covariates, measure calculation examples with a calculator, and more. Comprehensive adherence to the calculation workbooks is required for accurate MIPS reporting of these measures.
 
