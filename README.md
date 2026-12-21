@@ -1,3 +1,7 @@
+> [!IMPORTANT]
+> Use of these Materials is subject to the [Copyright and Terms of Use](LICENSE.md).
+> By accessing, downloading, or using them, you agree to those terms.
+
 ## Overview
 This repository provides access to the calculation methods and supporting materials for MIPS CQMs 518–522.
 
@@ -22,3 +26,7 @@ CQMs 518–522 are co-stewarded by Patient360 and Limber/Net Health.
 > [Patient360](https://patient360.com) and [Limber/Net Health](https://www.limberhealth.com) can help you collect PROMs, track your CQM performance throughout the year and submit with confidence.
 
 <img src="assets/limber-p360-logo.png" height="63"/>
+
+## Copyright and Terms of Use
+© 2026 Limber Health, Inc. and Patient360, LLC. All Rights Reserved.
+See [LICENSE.md](LICENSE.md) for full terms.
