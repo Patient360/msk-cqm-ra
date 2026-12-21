@@ -17,6 +17,9 @@ The following calculation workbooks provide free access to the methodology and s
 ## User Guides
 These plain-language user guides cover MIPS Clinical Quality Measures (CQMs) 518–522, which assess functional improvement for patients with neck, upper extremity, back, lower extremity and knee impairments. The official CMS measure specifications are the source of truth. These user guides help explain the CQMs in everyday terms but don't replace the specifications. Consult them to make sure your MIPS reporting is accurate. CMS posts the final 2027 measure specifications in the [QPP Resource Library](https://qpp.cms.gov/resources/resource-library).
 
+* [MIPS CQMs 518–522 User Guide](https://github.com/Patient360/msk-cqm-ra/raw/main/RY2027/MIPS%20CQMs%20518-522%20User%20Guide.pdf)
+* [MIPS CQMs 518–522 FAQs](https://github.com/Patient360/msk-cqm-ra/raw/main/RY2027/MIPS%20CQMs%20518-522%20FAQs.pdf)
+
 ## MSK Measure Stewards
 CQMs 518–522 are co-stewarded by Patient360 and Limber/Net Health.
 
