@@ -12,4 +12,4 @@ You are solely responsible for understanding and following all calculations and 
 
 The Materials are not clinical guidelines, do not establish a standard of care, and do not guarantee any MIPS/QPP score or payment outcome.
 
-Limited proprietary coding (including CPT®) is included for convenience. Users must obtain any necessary code set licenses. The measures rely on third-party PROMs that remain subject to their owners’ terms.
+Limited proprietary coding (including CPT®) is included for convenience. Users must obtain any necessary code set licenses. The measures rely on third-party PROMs that remain subject to their owners’ terms. All rights not expressly granted are reserved.

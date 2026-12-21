@@ -8,11 +8,11 @@ This repository provides access to the calculation methods and supporting materi
 ## Calculation Workbooks
 The following calculation workbooks provide free access to the methodology and steps needed to calculate each measure. This includes risk adjustment covariates, measure calculation examples with a calculator, and more. Comprehensive adherence to the calculation workbooks is required for accurate MIPS reporting of these measures.
 
-* [Quality ID #518: Functional Improvement for Patients with Neck Impairments](RY2027/QID518.xlsx)
-* [Quality ID #519: Functional Improvement for Patients with Upper Extremity Impairments](RY2027/QID519.xlsx)
-* [Quality ID #520: Functional Improvement for Patients with Back Impairments](RY2027/QID520.xlsx)
-* [Quality ID #521: Functional Improvement for Patients with Lower Extremity Impairments](RY2027/QID521.xlsx)
-* [Quality ID #522: Functional Improvement for Patients with Knee Impairments](RY2027/QID522.xlsx)
+* [Quality ID #518: Functional Improvement for Patients with Neck Impairments](RY2027/CQM518.xlsx)
+* [Quality ID #519: Functional Improvement for Patients with Upper Extremity Impairments](RY2027/CQM519.xlsx)
+* [Quality ID #520: Functional Improvement for Patients with Back Impairments](RY2027/CQM520.xlsx)
+* [Quality ID #521: Functional Improvement for Patients with Lower Extremity Impairments](RY2027/CQM521.xlsx)
+* [Quality ID #522: Functional Improvement for Patients with Knee Impairments](RY2027/CQM522.xlsx)
 
 ## User Guides
 These plain-language user guides cover MIPS Clinical Quality Measures (CQMs) 518–522, which assess functional improvement for patients with neck, upper extremity, back, lower extremity and knee impairments. The official CMS measure specifications are the source of truth. These user guides help explain the CQMs in everyday terms but don't replace the specifications. Consult them to make sure your MIPS reporting is accurate. CMS posts the final 2027 measure specifications in the [QPP Resource Library](https://qpp.cms.gov/resources/resource-library).
